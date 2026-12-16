@@ -1,17 +1,19 @@
 class Solution {
     public boolean canConstruct(String ransomNote, String magazine) {
-    
-        int[] charCount = new int[26];
-        for (char c : magazine.toCharArray()) {
-            charCount[c - 'a']++;
-        }
-        for (char c : ransomNote.toCharArray()) {
-            if (charCount[c - 'a'] == 0) {
+        char[] chars = magazine.toCharArray();
+        for (char ch : ransomNote.toCharArray()) {
+            boolean found = false;
+            for (int i = 0; i < chars.length; i++) {
+                if (chars[i] == ch) {
+                    chars[i] = '#';
+                    found = true;
+                    break;
+                }
+            }
+            if (!found) {
                 return false;
             }
-            charCount[c - 'a']--;
         }
-
         return true;
     }
 }
