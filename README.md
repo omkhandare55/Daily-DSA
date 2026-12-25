@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/omkhandare55/Daily-DSA/tree/master/0001-two-sum) |
 | [0041-first-missing-positive](https://github.com/omkhandare55/Daily-DSA/tree/master/0041-first-missing-positive) |
 | [0073-set-matrix-zeroes](https://github.com/omkhandare55/Daily-DSA/tree/master/0073-set-matrix-zeroes) |
+| [0202-happy-number](https://github.com/omkhandare55/Daily-DSA/tree/master/0202-happy-number) |
 | [0229-majority-element-ii](https://github.com/omkhandare55/Daily-DSA/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/omkhandare55/Daily-DSA/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/omkhandare55/Daily-DSA/tree/master/0383-ransom-note) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/omkhandare55/Daily-DSA/tree/master/0070-climbing-stairs) |
+| [0202-happy-number](https://github.com/omkhandare55/Daily-DSA/tree/master/0202-happy-number) |
 | [0509-fibonacci-number](https://github.com/omkhandare55/Daily-DSA/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/omkhandare55/Daily-DSA/tree/master/0633-sum-of-square-numbers) |
 | [1137-n-th-tribonacci-number](https://github.com/omkhandare55/Daily-DSA/tree/master/1137-n-th-tribonacci-number) |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/omkhandare55/Daily-DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/omkhandare55/Daily-DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/omkhandare55/Daily-DSA/tree/master/0151-reverse-words-in-a-string) |
+| [0202-happy-number](https://github.com/omkhandare55/Daily-DSA/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/omkhandare55/Daily-DSA/tree/master/0287-find-the-duplicate-number) |
 | [0392-is-subsequence](https://github.com/omkhandare55/Daily-DSA/tree/master/0392-is-subsequence) |
 | [0633-sum-of-square-numbers](https://github.com/omkhandare55/Daily-DSA/tree/master/0633-sum-of-square-numbers) |
@@ -220,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0202-happy-number](https://github.com/omkhandare55/Daily-DSA/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/omkhandare55/Daily-DSA/tree/master/0287-find-the-duplicate-number) |
 ## Breadth-First Search
 |  |
