@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/omkhandare55/Daily-DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2965-find-missing-and-repeated-values](https://github.com/omkhandare55/Daily-DSA/tree/master/2965-find-missing-and-repeated-values) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/omkhandare55/Daily-DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
+| [3842-toggle-light-bulbs](https://github.com/omkhandare55/Daily-DSA/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/omkhandare55/Daily-DSA/tree/master/3886-sum-of-sortable-integers) |
 ## Hash Table
 |  |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1394-find-lucky-integer-in-an-array](https://github.com/omkhandare55/Daily-DSA/tree/master/1394-find-lucky-integer-in-an-array) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/omkhandare55/Daily-DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2965-find-missing-and-repeated-values](https://github.com/omkhandare55/Daily-DSA/tree/master/2965-find-missing-and-repeated-values) |
+| [3842-toggle-light-bulbs](https://github.com/omkhandare55/Daily-DSA/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
@@ -196,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/omkhandare55/Daily-DSA/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/omkhandare55/Daily-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/omkhandare55/Daily-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3842-toggle-light-bulbs](https://github.com/omkhandare55/Daily-DSA/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/omkhandare55/Daily-DSA/tree/master/3886-sum-of-sortable-integers) |
 ## Prefix Sum
 |  |
@@ -331,5 +334,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [3842-toggle-light-bulbs](https://github.com/omkhandare55/Daily-DSA/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/omkhandare55/Daily-DSA/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
