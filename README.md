@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2348-number-of-zero-filled-subarrays](https://github.com/omkhandare55/Daily-DSA/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2965-find-missing-and-repeated-values](https://github.com/omkhandare55/Daily-DSA/tree/master/2965-find-missing-and-repeated-values) |
 | [3886-sum-of-sortable-integers](https://github.com/omkhandare55/Daily-DSA/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/omkhandare55/Daily-DSA/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/omkhandare55/Daily-DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/omkhandare55/Daily-DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/omkhandare55/Daily-DSA/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/omkhandare55/Daily-DSA/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
@@ -326,4 +328,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/omkhandare55/Daily-DSA/tree/master/0503-next-greater-element-ii) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/omkhandare55/Daily-DSA/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
