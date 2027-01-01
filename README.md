@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0162-find-peak-element](https://github.com/omkhandare55/Daily-DSA/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/omkhandare55/Daily-DSA/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/omkhandare55/Daily-DSA/tree/master/0287-find-the-duplicate-number) |
 | [0633-sum-of-square-numbers](https://github.com/omkhandare55/Daily-DSA/tree/master/0633-sum-of-square-numbers) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/omkhandare55/Daily-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -344,4 +345,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/omkhandare55/Daily-DSA/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/omkhandare55/Daily-DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
